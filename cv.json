@@ -44,7 +44,7 @@
       "position": "Member of Technical Staff",
       "url": "https://www.cockroachlabs.com",
       "startDate": "2026-07-06",
-      "summary": "",
+      "summary": "Building infrastructure and tooling for durable AI agents and maintaining CockroachDB's official MCP server.",
       "highlights": [
         "Designed Kubernetes-based infrastructure for durable AI agents: isolated sandboxes, attachable MCP servers, configurable harnesses, and stateful sessions persisted to GCS.",
         "Maintained the official CockroachDB MCP server, implementing CIMD autorization and stateless protocol updates while adding security-complaint tools for cluster and database management."
@@ -58,7 +58,7 @@
       "url": "https://www.cockroachlabs.com",
       "startDate": "2026-01-06",
       "endDate": "2026-07-06",
-      "summary": "",
+      "summary": "Built an AI-powered diagnostics platform that helps support engineers find root causes in large volumes of cluster debug data.",
       "highlights": [
         "Engineered an AI-powered diagnostics platform with automated ingestion of hundreds of GB of debug data (per day), agentic root-cause analysis workflows, and an interactive copilot for support engineeres.",
         "Integrated a suite of diagnostic and developer tools, including a duckdb-backed SQL interface, file explorer, pprof viewer, emphemeral interactive docker-based shell, and sharable agent skills library for the copilot."
