@@ -40,22 +40,35 @@
     {
       "name": "Cockroach Labs",
       "location": "Bangalore, India",
-      "description": "Cockroach Labs is the creator of CockroachDB, the cloud native, distributed SQL database 338+ enterprises trust to run mission-critical applications.",
+      "description": "Cockroach Labs is the creator of CockroachDB, the cloud native, distributed SQL database 300+ enterprises trust to run mission-critical applications.",
       "position": "Member of Technical Staff",
       "url": "https://www.cockroachlabs.com",
       "startDate": "2026-07-06",
-      "summary": "Developed internal AI-powered diagnostic platforms and cloud-native infrastructure for orchestrating stateful, durable AI agents.",
+      "summary": "",
       "highlights": [
-        "Built Support Workspace, an internal platform enabling technical support engineers to inspect 100s of GBs of debug data via automated ingestion, agentic workflows for preliminary root-cause analysis, and an interactive AI copilot.",
-        "Integrated a suite of diagnostic and developer tools into Support Workspace, including a SQL editor and viewer, file explorer, pprof viewer, an interactive Docker container shell, and an agent skills collection.",
-        "Architected Kubernetes-orchestrated infrastructure for durable AI agents supporting isolated sandboxes, attached MCP servers, customizable agent harnesses, and stateful sessions backed by GCS buckets as memory stores."
+        "Designed Kubernetes-based infrastructure for durable AI agents: isolated sandboxes, attachable MCP servers, configurable harnesses, and stateful sessions persisted to GCS.",
+        "Maintained the official CockroachDB MCP server, implementing CIMD autorization and stateless protocol updates while adding security-complaint tools for cluster and database management."
       ]
     },
     {
       "name": "Cockroach Labs",
       "location": "Bangalore, India",
-      "description": "Cockroach Labs is the creator of CockroachDB, the cloud native, distributed SQL database 338+ enterprises trust to run mission-critical applications.",
-      "position": "Summer SWE Intern",
+      "description": "Cockroach Labs is the creator of CockroachDB, the cloud native, distributed SQL database 300+ enterprises trust to run mission-critical applications.",
+      "position": "Software Engineer Intern",
+      "url": "https://www.cockroachlabs.com",
+      "startDate": "2026-01-06",
+      "endDate": "2026-07-06",
+      "summary": "",
+      "highlights": [
+        "Engineered an AI-powered diagnostics platform with automated ingestion of hundreds of GB of debug data (per day), agentic root-cause analysis workflows, and an interactive copilot for support engineeres.",
+        "Integrated a suite of diagnostic and developer tools, including a duckdb-backed SQL interface, file explorer, pprof viewer, emphemeral interactive docker-based shell, and sharable agent skills library for the copilot."
+      ]
+    },
+    {
+      "name": "Cockroach Labs",
+      "location": "Bangalore, India",
+      "description": "Cockroach Labs is the creator of CockroachDB, the cloud native, distributed SQL database 300+ enterprises trust to run mission-critical applications.",
+      "position": "Software Engineer Intern",
       "url": "https://www.cockroachlabs.com",
       "startDate": "2025-05-19",
       "endDate": "2025-07-31",
@@ -198,7 +211,15 @@
         "Integrated Nix to dynamically provision arbitrary compiler and runtime packages on demand alongside preconfigured multi-language engines.",
         "Exposed a multi-phase execution REST API with OpenAPI schemas via Chi and Huma supporting multi-file mounts, custom workflows, and shell-free execution for accurate runtime metrics."
       ],
-      "keywords": ["Go", "Isolate", "Nix", "Linux", "cgroups", "Docker", "Sandboxing"],
+      "keywords": [
+        "Go",
+        "Isolate",
+        "Nix",
+        "Linux",
+        "cgroups",
+        "Docker",
+        "Sandboxing"
+      ],
       "startDate": "2025-09-09",
       "endDate": "2026-09-09",
       "url": "https://github.com/thecomputerm/localbox",
@@ -228,7 +249,14 @@
         "Built decentralized peer-to-peer block and transaction gossip over WebRTC (Trystero) with Firebase signaling and compact binary serialization via CBOR.",
         "Secured wallets, transaction signing, and block verification using Ed25519 cryptography in a reactive SolidJS and SolidStart web interface."
       ],
-      "keywords": ["SolidJS", "TypeScript", "WebRTC", "Blockchain", "Ed25519", "CBOR"],
+      "keywords": [
+        "SolidJS",
+        "TypeScript",
+        "WebRTC",
+        "Blockchain",
+        "Ed25519",
+        "CBOR"
+      ],
       "startDate": "2024-11-23",
       "endDate": "2025-05-09",
       "url": "https://github.com/thecomputerm/demochain",
