@@ -6,7 +6,6 @@
     "start": "resume serve -d docs -r cv.json -t @jsonresume/jsonresume-theme-consultant-polished",
     "cv": "resume export docs/cv.html -r cv.json -t @jsonresume/jsonresume-theme-consultant-polished",
     "lint": "resume validate -r cv.json && resume audit cv.json --theme @jsonresume/jsonresume-theme-consultant-polished",
-    "preresume": "bun run convert.ts",
     "resume": "rendercv render rendercv.yaml -nopng -nomd --pdf-path ./docs/resume.pdf"
   },
   "devDependencies": {
