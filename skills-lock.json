@@ -1,5 +1,12 @@
 {
   "skills": {
+    "cover-letter-generator": {
+      "commit": "74ae19e7c62b0516d1c298328e5544976c12da5d",
+      "computedHash": "86d0f4ab6385cfad3b1da90b1c91613d4f7dc0738361b529732b8178c533c625",
+      "skillPath": "skills/cover-letter-generator/SKILL.md",
+      "source": "Paramchoudhary/ResumeSkills",
+      "sourceType": "github"
+    },
     "rendercv": {
       "commit": "8827ed90076b85bb0054307415ed24c0e9083326",
       "computedHash": "1f3052c04ca18237fd9346b3a657180ba8e336a0fdfd4e5699476d9cb5c17d20",
