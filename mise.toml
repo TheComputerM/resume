@@ -1,0 +1,2 @@
+[tools]
+"pypi:rendercv" = { version = "latest", extras = "full" }
