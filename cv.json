@@ -76,7 +76,7 @@
       "highlights": [
         "Added an OpenTelemetry-compatible log sink for CockroachDB to standardize observability and enhance system interoperability.",
         "Introduced Protocol Buffers as a log serialization option, enabling a 20% reduction in network egress.",
-        "Created a OpenTelemetry processor to redact sensitive logs on-the-fly, reducing network throughput by 50%."
+        "Created an OpenTelemetry processor to redact sensitive logs on-the-fly, reducing network throughput by 50%."
       ]
     },
     {
@@ -268,11 +268,12 @@
       "name": "FFIgenPad",
       "description": "A web application that generates Dart FFI bindings from C header files directly in the browser using LibClang and WebAssembly.",
       "highlights": [
-        "Also built libclang-wasm as a separate module.",
-        "No server needed, runs completely in the browser.",
-        "Has a mini file-system to manage multiple header files and dependencies."
+        "Removes the need to install ffigen and set up its dependencies locally: paste C headers and get Dart FFI bindings instantly in the browser.",
+        "No server needed: compiled both libclang and ffigen to WebAssembly (the latter with dart2wasm), so all computation runs on the client's machine.",
+        "Has a embedded file-system to manage multiple header files and dependencies.",
+        "Doubled as a stress test of the dart2wasm compiler; findings documented in a blog post. Demo hosted publicly and featured in the Dart blog's GSoC 2024 results."
       ],
-      "keywords": ["Dart", "WASM", "FFI", "SolidJS"],
+      "keywords": ["Dart", "WASM", "FFI", "dart2wasm", "libclang", "SolidJS"],
       "startDate": "2024-05-27",
       "endDate": "2024-09-02",
       "url": "https://github.com/thecomputerm/ffigenpad",
@@ -302,9 +303,10 @@
       "highlights": [
         "Built Multipartus, enabling students to search courses with BM25 full-text indexing, browse lectures across sections and semesters, and download timestamped slide decks.",
         "Engineered a Go and Gin backend backed by SurrealDB and Logto OIDC authentication, rewriting encrypted HLS (m3u8) manifests to support AES-128 key delivery and multi-angle playback.",
+        "Reverse-engineered the university's closed LMS service and built 20+ API endpoints, reducing network load by 70%.",
         "Developed a responsive cross-platform Flutter client across web, desktop, and mobile using MediaKit for video streaming and Signals for reactive state management."
       ],
-      "keywords": ["Flutter", "Dart", "Go", "Gin", "SurrealDB", "OIDC", "HLS"],
+      "keywords": ["Flutter", "Dart", "Go", "Gin", "SurrealDB", "Streaming"],
       "startDate": "2023-06-28",
       "endDate": "2025-07-17",
       "url": "https://github.com/crux-bphc/lex",
