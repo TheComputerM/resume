@@ -13,10 +13,10 @@
     "@types/bun": "latest"
   },
   "peerDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
-    "@jsonresume/jsonresume-theme-consultant-polished": "^1.0.4",
-    "resume-cli": "^3.8.3"
+    "@jsonresume/jsonresume-theme-consultant-polished": "^1.0.7",
+    "resume-cli": "^3.11.0"
   }
 }
