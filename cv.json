@@ -47,7 +47,7 @@
       "summary": "Building infrastructure and tooling for durable AI agents and maintaining CockroachDB's official MCP server.",
       "highlights": [
         "Designed Kubernetes-based infrastructure for durable AI agents: isolated sandboxes, attachable MCP servers, configurable harnesses, and stateful sessions persisted to GCS.",
-        "Maintained the official CockroachDB MCP server, implementing CIMD autorization and stateless protocol updates while adding security-complaint tools for cluster and database management."
+        "Maintained the official CockroachDB MCP server, implementing CIMD authorization and stateless protocol updates while adding security-compliant tools for cluster and database management."
       ]
     },
     {
@@ -60,8 +60,8 @@
       "endDate": "2026-07-06",
       "summary": "Built an AI-powered diagnostics platform that helps support engineers find root causes in large volumes of cluster debug data.",
       "highlights": [
-        "Engineered an AI-powered diagnostics platform with automated ingestion of hundreds of GB of debug data (per day), agentic root-cause analysis workflows, and an interactive copilot for support engineeres.",
-        "Integrated a suite of diagnostic and developer tools, including a duckdb-backed SQL interface, file explorer, pprof viewer, emphemeral interactive docker-based shell, and sharable agent skills library for the copilot."
+        "Engineered an AI-powered diagnostics platform with automated ingestion of hundreds of GB of debug data (per day), agentic root-cause analysis workflows, and an interactive copilot for support engineers.",
+        "Integrated a suite of diagnostic and developer tools, including a duckdb-backed SQL interface, file explorer, pprof viewer, ephemeral interactive Docker-based shell, and shareable agent skills library for the copilot."
       ]
     },
     {
@@ -76,7 +76,7 @@
       "highlights": [
         "Added an OpenTelemetry-compatible log sink for CockroachDB to standardize observability and enhance system interoperability.",
         "Introduced Protocol Buffers as a log serialization option, enabling a 20% reduction in network egress.",
-        "Created an OpenTelemetry processor to redact sensitive logs on-the-fly, reducing network throughput by 50%."
+        "Created an OpenTelemetry processor to redact sensitive logs on-the-fly, increasing network throughput by 50%."
       ]
     },
     {
